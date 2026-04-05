@@ -1,0 +1,27 @@
+langchain
+langchain-community 
+langchain-core
+langchain-text-splitters>=0.3.0
+langchain-huggingface>=0.1.0
+faiss-cpu
+sentence-transformers
+pypdf
+python-dotenv
+google-genai
+streamlit
+tiktoken
+rank-bm25
+
+# ================================
+# 🎤 STT (Speech to Text)
+# ================================
+openai-whisper
+# torch
+numpy
+soundfile
+
+# ================================
+# 🔊 TTS (Text to Speech)
+# ================================
+gTTS
+pydub
